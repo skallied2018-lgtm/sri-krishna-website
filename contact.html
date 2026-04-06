@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Sri Krishna Allied and Health Science</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <img src="logo.png" alt="College Logo">
+  <h1>Sri Krishna Allied and Health Science</h1>
+  <p><b>ISO 9001 - 2015 Govt of India TN/7162 Certification Institution</b></p>
+  <p><b>Aruvi Social and Education Development Trust</b></p>
+  <p><b>Chairman:</b> N. KAVIYARASAN M.A, B.ED</p>
+  <p>No.18/F, Gudiyatham Road, Pallikonda, Savadi, Vellore - 635 809</p>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="courses.html">Courses</a>
+  <a href="gallery.html">Gallery</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<section>
+  <h2>CONTACT FOR ADMISSION</h2>
+
+  <div class="contact-box">
+    <p><b>Admission Contact:</b> 8838706130, 824872985</p>
+    <p><b>Email:</b> kaviagavan@gmail.com</p>
+    <p><b>Address:</b> No.18/F, Gudiyatham Road, Pallikonda, Savadi, Vellore - 635 809</p>
+  </div>
+
+  <div class="form-box">
+    <form onsubmit="sendMessage(event)">
+      <h3 style="text-align:center;color:#0f4c75;margin-bottom:15px;">Send Enquiry</h3>
+      <input type="text" id="name" placeholder="Enter Your Name" required>
+      <input type="text" id="phone" placeholder="Enter Your Phone Number" required>
+      <textarea id="message" rows="5" placeholder="Enter Your Message" required></textarea>
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+
+  <p id="successMsg"></p>
+
+  <div class="map">
+    <iframe 
+      src="https://www.google.com/maps?q=Pallikonda,Vellore&output=embed"
+      width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy">
+    </iframe>
+  </div>
+
+</section>
+
+<footer>
+  <p>© 2026 Sri Krishna Allied and Health Science | All Rights Reserved</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/918838706130" target="_blank">WhatsApp</a>
+
+<script>
+  function sendMessage(event){
+    event.preventDefault();
+    document.getElementById("successMsg").innerHTML =
+      "Thank you! Your enquiry has been submitted successfully.";
+
+    document.getElementById("name").value="";
+    document.getElementById("phone").value="";
+    document.getElementById("message").value="";
+  }
+</script>
+
+</body>
+</html>

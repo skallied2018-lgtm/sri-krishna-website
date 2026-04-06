@@ -1,0 +1,17 @@
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore temporary files
+*.log
+*.tmp
+
+# Ignore node modules (if you use later)
+node_modules/
+
+# Ignore VS Code settings
+.vscode/
+
+# Ignore build folder (if any)
+dist/
+build/
